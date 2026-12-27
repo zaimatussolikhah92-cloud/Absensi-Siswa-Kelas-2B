@@ -1,5 +1,5 @@
-/* Isi setelah membuat proyek Supabase. Jangan pernah menaruh service_role key di sini. */
+/* Konfigurasi Supabase Absensi Kelas Guru */
 window.ABSEN_SUPABASE = {
-  url: 'https://GANTI-PROJECT-ID.supabase.co',
-  anonKey: 'GANTI_DENGAN_SUPABASE_ANON_PUBLIC_KEY'
+  url: 'https://xccrvzhubgnmwmixljkg.supabase.co',
+  anonKey: 'sb_publishable_z03g-v3uasA6zLVOwVigrw_bzCLhs8D'
 };
